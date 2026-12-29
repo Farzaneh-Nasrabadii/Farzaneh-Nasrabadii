@@ -49,7 +49,7 @@ Concepts: Object-Oriented Programming • Clean Code • Unit Testing • Databa
 
 - 🇮🇷 Persian — Native
 - 🇬🇧 English — C1
-- 🇩🇪 German — B1, currently preparing for B2
+- 🇩🇪 German — B2
 
 ---
 
